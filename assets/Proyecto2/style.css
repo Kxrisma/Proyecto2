@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f4f4f4; display: flex; flex-direction: column; min-height: 100vh; }
+header { background: #000; color: #fff; padding: 10px 20px; }
+.navbar { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: bold; }
+.btn { padding: 8px 15px; border: none; background: #ffd300; cursor: pointer; border-radius: 5px; }
+.btn:hover { background: #ffbf00; }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; padding: 20px; flex: 1; }
+.product-card { background: #fff; padding: 10px; border-radius: 8px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.product-card img { max-width: 100%; height: auto; border-radius: 5px; }
+footer { background: #000; color: #fff; text-align: center; padding: 15px; }
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; }
+.modal.hidden { display: none; }
+.modal-content { background: #fff; padding: 20px; border-radius: 10px; width: 300px; }
+.close { float: right; font-size: 1.5rem; cursor: pointer; }
+.modal-buttons { margin-top: 15px; display: flex; justify-content: space-between; }
+.btn-clear { background: #ccc; }
+.btn-clear:hover { background: #aaa; }
+@media (max-width: 600px) {
+  .products-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+}
